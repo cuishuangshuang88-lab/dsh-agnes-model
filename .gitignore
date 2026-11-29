@@ -1,0 +1,8 @@
+# 任何凭据 / 本地文件都不进仓库
+*.bak-*
+.creds*
+.credentials*
+*.key
+.env
+__pycache__/
+.DS_Store
